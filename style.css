@@ -1,0 +1,60 @@
+
+
+/* .container {
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 10%;
+    margin-bottom: 10%;
+}
+.btn{
+    background: linear-gradient(135deg, #e3f11e, #05b90e);
+    color: white;
+
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 1px;
+
+    padding: 14px 32px;
+    border: none;
+    border-radius: 20px;
+
+    cursor: pointer;
+ width: 90%;
+} */
+
+
+/* Prevent extra scrolling caused by padding and borders */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 50vw;          /* viewport width */
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 10vh;     /* viewport height */
+    margin-bottom: 10vh;  /* viewport height */
+}
+
+img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.btn{
+    width: 100%;
+    display: block;
+    background: linear-gradient(135deg, #e3f11e, #05b90e);
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    padding: 2vh 2vw;   /* viewport-based spacing */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
